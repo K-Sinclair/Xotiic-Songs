@@ -747,18 +747,19 @@ window.XOTIICDUCK_RELEASES = [
   },
   {
     "id": "who-owns-winter",
-    "title": "Who Owns Winter",
+    "title": "Who Owns The Winter?",
     "artist": "XotiicDuck",
     "album": "Single",
     "releaseType": "Single",
     "genre": "Anime J-Rock",
-    "releaseDate": "2026-08-26",
-    "duration": 287,
+    "releaseDate": "2026-12-08",
+    "duration": 291,
     "audio": "music/who-owns-winter.mp3",
     "cover": "covers/who-owns-winter.webp",
-    "status": "draft",
+    "status": "scheduled",
     "createdAt": "2026-08-26T04:36:02.817Z",
-    "updatedAt": "2026-11-26T08:49:27.000Z"
+    "updatedAt": "2026-11-30T01:43:40.331Z",
+    "releaseAt": "2026-12-07T23:00:00.000Z"
   },
   {
     "id": "tomorrow-has-no-king",
