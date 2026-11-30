@@ -1479,5 +1479,20 @@ window.XOTIICDUCK_RELEASES = [
     "createdAt": "2026-11-25T22:58:46.054Z",
     "updatedAt": "2026-11-25T22:58:46.054Z",
     "publishedAt": "2026-11-25T22:58:46.054Z"
+  },
+  {
+    "id": "you-can-t-say-we-dont-belong",
+    "title": "You Can'T Say We Dont Belong",
+    "artist": "XotiicDuck",
+    "album": "Single",
+    "releaseType": "Single",
+    "genre": "Anime J-Rock",
+    "releaseDate": "2026-11-30",
+    "duration": 303,
+    "audio": "music/you-can-t-say-we-dont-belong.mp3",
+    "cover": "covers/you-can-t-say-we-dont-belong.webp",
+    "status": "draft",
+    "createdAt": "2026-11-30T01:47:40.113Z",
+    "updatedAt": "2026-11-30T01:47:40.113Z"
   }
 ];
