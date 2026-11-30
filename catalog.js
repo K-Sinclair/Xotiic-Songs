@@ -1482,7 +1482,7 @@ window.XOTIICDUCK_RELEASES = [
   },
   {
     "id": "you-can-t-say-we-dont-belong",
-    "title": "You Can'T Say We Dont Belong",
+    "title": "You Can't Say We Dont Belong",
     "artist": "XotiicDuck",
     "album": "Single",
     "releaseType": "Single",
@@ -1493,6 +1493,6 @@ window.XOTIICDUCK_RELEASES = [
     "cover": "covers/you-can-t-say-we-dont-belong.webp",
     "status": "draft",
     "createdAt": "2026-11-30T01:47:40.113Z",
-    "updatedAt": "2026-11-30T01:47:40.113Z"
+    "updatedAt": "2026-11-30T01:50:20.074Z"
   }
 ];
